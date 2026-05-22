@@ -4,7 +4,7 @@
 Shorten URLs, track clicks, and view basic analytics (referrer, timestamp, geolocation).
 
 ## Tech stack
-- **Framework:** Remix (TypeScript)
+- **Framework:** SvelteKit (TypeScript)
 - **Database:** SQLite
 - **Pipeline:** Dagger (TypeScript — no YAML, no vendor lock-in)
 
